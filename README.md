@@ -33,12 +33,6 @@ The app allows users to capture or upload plant leaf images and predicts possibl
 
 ---
 
-## 📱 Screenshots
-
-(Add your app screenshots here)
-
----
-
 ## 🧠 Machine Learning Model
 
 The application uses a TensorFlow Lite image classification model trained to identify different plant diseases from leaf images.
